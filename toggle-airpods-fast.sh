@@ -2,7 +2,7 @@
 
 # @raycast.schemaVersion 1
 # @raycast.title Toggle AirPods Listening Mode
-# @raycast.mode compact
+# @raycast.mode silent
 # @raycast.description Toggle between Transparency and Noise Cancellation.
 
 result=$(/usr/bin/osascript 2>&1 <<'APPLESCRIPT'
